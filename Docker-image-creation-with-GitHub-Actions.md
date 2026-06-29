@@ -72,7 +72,7 @@ jobs:
  * Este ejemplo utiliza la acción `docker/login-action` para iniciar sesión y la acción `docker/build-push-action` para construir y publicar.
  * La etiqueta `ghcr.io/${{ github.repository }}` se refieren a la URL del registro de `GitHub`, tu nombre de usuario y el nombre del repositorio.
  * Las etiquetas (`tags`) crean 2 versiones de la imagen:
-    - Una con el **ID específico del commit** (`${{ github.sha }}`), útil para trazabilidad.
+    - Una con el **ID específico del `commit`** (`${{ github.sha }}`), útil para trazabilidad.
     - Otra con la etiqueta `latest`, que siempre apunta a la versión más reciente.
  * Este ejemplo está pensado para que el repositorio tenga 2 proyectos (aunque puede tener más proyectos o tener 1).
     - Para crear dos o más imágenes `Docker` a partir de proyectos ubicados en un solo repositorio de `GitHub`, la mejor práctica es utilizar una estrategia de matriz (`matrix strategy`). Esto te permite definir un solo flujo de trabajo (`workflow`) que construirá y subirá tus imágenes en paralelo, manteniendo el código limpio y evitando la repetición. Parafraceando del sitio web [Stack Overflow](https://stackoverflow.com/questions/69619444/github-actions-building-a-multi-platform-image-using-multiple-dockerfiles).
