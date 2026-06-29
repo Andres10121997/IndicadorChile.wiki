@@ -35,15 +35,21 @@ jobs:
   build-and-push-image:
     runs-on: ubuntu-latest
     strategy:
+      runs-on: ${{ matrix.os }}
+    
+    strategy:
       fail-fast: false
       matrix:
         include:
           - project: API
+            os: ubuntu-latest
             dockerfile: ./API/Dockerfile
-            image_name: mi-repositorio/api
+            image_name: ${{ vars.IMAGE_NAME }}/api
+          
           - project: Web
+            os: ubuntu-latest
             dockerfile: ./Web/Dockerfile
-            image_name: mi-repositorio/web
+            image_name: ${{ vars.IMAGE_NAME }}/web
     
     steps:
     - name: Checkout code
