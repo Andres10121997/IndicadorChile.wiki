@@ -33,10 +33,6 @@ on:
 
 jobs:
   build-and-push-image:
-    runs-on: ubuntu-latest
-    strategy:
-      runs-on: ${{ matrix.os }}
-    
     strategy:
       fail-fast: false
       matrix:
@@ -50,6 +46,8 @@ jobs:
             os: ubuntu-latest
             dockerfile: ./Web/Dockerfile
             image_name: ${{ vars.IMAGE_NAME }}/web
+    
+    runs-on: ubuntu-latest
     
     steps:
     - name: Checkout code
