@@ -7,7 +7,7 @@ Para que `GitHub` cree una imagen de `Docker`, debes configurar una `GitHub Acti
 
 ## 2. Configura las credenciales de seguridad
   * **<ins>Crea un `Personal Access Token` (`PAT`)</ins>:** Ve a la [configuración de desarrollador](https://github.com/settings/apps) de tu cuenta de `GitHub`, crea un nuevo `token` con permisos para `write:packages` y `read:packages`.
-  * **<ins>Guarda el `token` como un secreto</ins>:** En tu repositorio, ve a [`Settings`](../../settings) > `Secrets and variables` > [`Actions`](../../settings/secrets/actions) y crea una nueva variable de repositorio (por ejemplo, `DOCKER_TOKEN`) donde almacenes el valor del token.
+  * **<ins>Guarda el `token` como un secreto</ins>:** En tu repositorio, ve a [`Settings`](../../settings) > `Secrets and variables` > [`Actions`](../../settings/secrets/actions) y crea una nueva variable de repositorio (por ejemplo, `DOCKER_TOKEN`) donde almacenes el valor del `token`.
 
 ## 3. Crea un flujo de `GitHub Actions`
   * **<ins>Crea un archivo `YAML` en tu repositorio</ins>:** Dentro de la carpeta `.github/workflows`, crea un archivo, por ejemplo: `docker-image.yml`.
