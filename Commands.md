@@ -2,7 +2,7 @@
 ## `Docker`
 ### `Docker Compose`
 #### Comandos de ciclo de vida.
-1. Inicia todos los servicios definidos en el archivo YAML en segundo plano (modo `detached`):
+1. Inicia todos los servicios definidos en el archivo `YAML` en segundo plano (modo `detached`):
 ```yaml
 docker compose up -d
 ```
